@@ -1,4 +1,6 @@
 # RootMe — Writeup (TryHackMe)
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/5807f60a-098e-4c85-809d-b7619f5a6787" />
+
 
 Documentation pas à pas de la résolution de la machine **RootMe** sur **TryHackMe**.
 
