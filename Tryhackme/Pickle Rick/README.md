@@ -1,6 +1,7 @@
 # Pickle Rick — Writeup (TryHackMe)
 
 Documentation pas à pas de la résolution de la room **Pickle Rick** sur **TryHackMe**, avec pour objectif de retrouver les **3 ingrédients secrets** de Rick.
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4477844b-1616-4e5c-b90e-c3f288c5a580" />
 
 ## Informations générales
 
