@@ -1,6 +1,7 @@
 # Endgame Trainer — Writeup (TryHackMe)
 
 Documentation pas à pas de la résolution du challenge **Endgame Trainer** en utilisant **Burp Suite Repeater** pour envoyer directement le coup gagnant à l'API (`POST /api/move`).
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/80218046-c99f-4940-9b55-d31962037012" />
 
 ## Informations générales
 
