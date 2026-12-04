@@ -1,6 +1,7 @@
 # Bounty Hacker — Writeup (TryHackMe)
 
 Documentation pas à pas de la résolution de la room **Bounty Hacker** sur **TryHackMe**.
+<img width="594" height="336" alt="image" src="https://github.com/user-attachments/assets/3c71a16e-c3c6-4899-b144-73de8a5dad2a" />
 
 ## Informations générales
 
